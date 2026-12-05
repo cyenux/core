@@ -172,6 +172,45 @@ public:
 		ar6.push_back(L"Cambria");
 		ar6.push_back(L"Caladea");
 		m_listLikes.push_back(ar6);
+
+		// 7 [Calibri]
+		m_mapNamesToIndex.insert(std::pair<std::wstring, int>(L"Calibri", 7));
+		m_mapNamesToIndex.insert(std::pair<std::wstring, int>(L"Calibri Light", 7));
+		m_mapNamesToIndex.insert(std::pair<std::wstring, int>(L"Carlito", 7));
+
+		std::vector<std::wstring> ar7;
+		ar7.push_back(L"Calibri");
+		ar7.push_back(L"Carlito");
+		m_listLikes.push_back(ar7);
+
+		// 8 [Aptos]
+		m_mapNamesToIndex.insert(std::pair<std::wstring, int>(L"Aptos", 8));
+		m_mapNamesToIndex.insert(std::pair<std::wstring, int>(L"Aptos Display", 8));
+		m_mapNamesToIndex.insert(std::pair<std::wstring, int>(L"Aptos Narrow", 8));
+		m_mapNamesToIndex.insert(std::pair<std::wstring, int>(L"Inter", 8));
+
+		std::vector<std::wstring> ar8;
+		ar8.push_back(L"Aptos");
+		ar8.push_back(L"Aptos Display");
+		ar8.push_back(L"Aptos Narrow");
+		ar8.push_back(L"Inter");
+		m_listLikes.push_back(ar8);
+
+		// 9 [Aptos Mono]
+		m_mapNamesToIndex.insert(std::pair<std::wstring, int>(L"Aptos Mono", 9));
+
+		std::vector<std::wstring> ar9;
+		ar9.push_back(L"Aptos Mono");
+		ar9.push_back(L"Liberation Mono");
+		m_listLikes.push_back(ar9);
+
+		// 10 [Aptos Serif]
+		m_mapNamesToIndex.insert(std::pair<std::wstring, int>(L"Aptos Serif", 10));
+
+		std::vector<std::wstring> ar10;
+		ar10.push_back(L"Aptos Serif");
+		ar10.push_back(L"Liberation Serif");
+		m_listLikes.push_back(ar10);
 	}
 
 	bool IsLikeFonts(const std::wstring& name, const std::wstring& req)
